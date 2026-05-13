@@ -6,7 +6,11 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.example</groupId>
+<<<<<<< HEAD
     <artifactId>password-generator</artifactId>
+=======
+    <artifactId>password-app</artifactId>
+>>>>>>> aee923fe6f99cce17c921c5f8bbcd7c01c18f4b5
     <version>1.0</version>
 
     <properties>
@@ -14,4 +18,17 @@
         <maven.compiler.target>17</maven.compiler.target>
     </properties>
 
+<<<<<<< HEAD
+=======
+    <dependencies>
+
+        <dependency>
+            <groupId>org.example</groupId>
+            <artifactId>password-generator</artifactId>
+            <version>1.0</version>
+        </dependency>
+
+    </dependencies>
+
+>>>>>>> aee923fe6f99cce17c921c5f8bbcd7c01c18f4b5
 </project>
